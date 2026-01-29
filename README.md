@@ -250,7 +250,7 @@ Managers only see their care home's data in the dashboard.
 I'm Hamad, a Microsoft 365 & Power Platform consultant specializing in SharePoint solutions, Power Automate workflows, and Power BI dashboards.
 
 - 🌐 [hamad365.com](https://hamad365.com)
-- 💼 [Upwork](https://www.upwork.com/freelancers/~yourprofile)
+- 💼 [Upwork](https://www.upwork.com/freelancers/~01f28bdcd32df9fe01)
 - 📧 h@hamad365.com
 
 ---
